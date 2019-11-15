@@ -2,6 +2,7 @@ Welcome to the lorawan-twin-workshop wiki!
 
 # TODO TODO
 
+* Goodiebags
 * Raspberry Pi 4 opzetten (Piet)
   * controleren HDMI-miniHDMI kabels genoeg?
   * Raspbian
