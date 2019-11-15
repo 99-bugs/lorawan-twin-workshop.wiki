@@ -2,12 +2,13 @@ Welcome to the lorawan-twin-workshop wiki!
 
 # TODO TODO
 
-* Raspberry Pi 4 opzetten
+* Raspberry Pi 4 opzetten (Piet)
   * controleren HDMI-miniHDMI kabels genoeg?
   * Raspbian
   * script controleren
-* Grove sensoren controleren
+* Grove sensoren controleren (Piet)
   * Franky vragen
-* Nieuwe setup
-  * Centraal node naar TTN (aantal connecties beperken) -> studenten maken koppeling met onze API
-  * Grafana?
+* Nieuwe setup (Sille)
+  * MQTT ipv TTN (aantal connecties beperken)
+  * Opzetten van eigen MQTT
+  * Node-red dashboard?
